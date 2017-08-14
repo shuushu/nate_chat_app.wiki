@@ -1,6 +1,6 @@
 # Add facebook AppID]
-[앱등록가이드](http://rhammer.tistory.com/37)
-[앱등록페이지](https://developers.facebook.com/docs/apps/register)
+- [앱등록가이드](https://firebase.google.com/docs/auth/web/facebook-login)
+- [앱등록페이지](https://developers.facebook.com/docs/apps/register)
 
 # Authentication
 상황)
