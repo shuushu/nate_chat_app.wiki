@@ -1,5 +1,7 @@
-# Add facebook AppID]
+# Add facebook AppID
 - [앱등록가이드](https://firebase.google.com/docs/auth/web/facebook-login)
+  http://jinbroing.tistory.com/135
+
 - [앱등록페이지](https://developers.facebook.com/docs/apps/register)
 
 # Authentication
