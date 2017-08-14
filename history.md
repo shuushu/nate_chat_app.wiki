@@ -1,3 +1,7 @@
+# Add facebook AppID
+
+[앱등록페이지](https://developers.facebook.com/docs/apps/register)
+
 # Authentication
 상황)
 firebase 관리자 화면에서 Authentication 에 user데이터가 기록 되는 반면, 
